@@ -1,0 +1,36 @@
+# Virtual Environment
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (VERY IMPORTANT)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Audio files (your app generates these)
+*.mp3
+*.wav
+
+# Data folder (temporary files)
+data/
+
+# Logs
+*.log
+
+# VS Code settings (optional)
+.vscode/
+
+# Jupyter (if you ever use)
+.ipynb_checkpoints/
+
+# Build files
+dist/
+build/
